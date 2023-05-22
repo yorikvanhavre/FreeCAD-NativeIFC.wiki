@@ -45,12 +45,12 @@ Working with native IFC files in FreeCAD is simple: Open an existing IFC file or
 
 * From menu `File` → `Open` or `File` → `Insert`: choose an IFC file, choose the **NativeIFC** importer
 * From the start page: set "ifc_import" as a [default importer for IFC files](https://wiki.freecad.org/Fine-tuning#Specific_Workbenches), then just click an IFC file
-![example workflow](images/workflow01.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow01.jpg)
 * Set the desired options. For large files, creating one root object only and no shapes (coin representatipon only) is the fastest way. Objects can have their children and shapes expanded later, as needed. A "no representation" mode is also available, which will load the IFC file structure in the tree, but no 3D representation is created
-![example workflow](images/workflow08.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow08.jpg)
 * A FreeCAD document is created
 * An object is created representing the IFC root document + project
-![example workflow](images/workflow02.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow02.jpg)
 
 #### From Python
 
@@ -64,9 +64,9 @@ ifc_import.open(filepath) # or ifc_import.insert(fileapth,document)
 #### From the UI
  
 * Right-click any IFC object on the tree and select **Expand children**
-![example workflow](images/workflow03.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow03.jpg)
 * A site object, or any other child object is created. You can further expand those children, until there is no more child
-![example workflow](images/workflow04.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow04.jpg)
 
 #### From Python
 
@@ -106,7 +106,7 @@ myObject.Document.recompute()
 #### From the UI
 
 Change values like name, description... directly from the object's properties
-![example workflow](images/workflow05.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow05.jpg)
 
 #### From Python
 
@@ -138,9 +138,9 @@ ifc_diff.get_diff(project)
 
 * When any attribute of an object in an IFC document has changed, the icon of the IFC document object shows a red dot, and a **save** option becomes available when right-clicking it
 * Manually: Right-click the project object in the tree -> Save or Save as
-![example workflow](images/workflow06.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow06.jpg)
 * After saving, only the changed parameters have changed in the linked IFC file
-![example workflow](images/workflow07.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow07.jpg)
 * Automatically: Save the FreeCAD document
 
 #### From Python
@@ -266,7 +266,7 @@ myProject.Schema = "IFC4"
 * This view can now be annotated using Draft tools
 * This view and its annotations can be exported to DXF/DWG using File -> Export
 * This view and its annotations can be added to a printable page using the [TechDraw Workbench](https://wiki.freecad.org/TechDraw_Workbench)
-![example workflow](images/workflow09.jpg)
+![example workflow](https://github.com/yorikvanhavre/FreeCAD-NativeIFC/blob/main/doc/images/workflow09.jpg)
 
 
 ### To be documented
@@ -274,4 +274,3 @@ myProject.Schema = "IFC4"
 * [ ] **Modify the shape of an element**
 * [ ] **Extracting quantities from an IFC file**
 * [ ] **Creating renderings of an IFC file**
-
