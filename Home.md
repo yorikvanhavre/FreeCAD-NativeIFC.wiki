@@ -1,5 +1,5 @@
 Welcome to the FreeCAD-NativeIFC wiki!
 
-[Documentation](Documentation.md)
+[Documentation](Documentation)
 
 [subfolder file](subfolder/README)
